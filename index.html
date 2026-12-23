@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Geetanjali Chawla</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Geetanjali Chawla, full stack developer working on web apps, payment systems and AI features.">
+<link rel="canonical" href="https://geetanjalichawla.github.io/">
+<link rel="icon" href="photo.jpg">
+<meta property="og:title" content="Geetanjali Chawla, full stack developer">
+<meta property="og:description" content="Web apps, payment systems and AI features.">
+<meta property="og:image" content="https://geetanjalichawla.github.io/photo.jpg">
+<meta property="og:url" content="https://geetanjalichawla.github.io/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="ai.css"></head><body>
+<canvas id="orb" aria-hidden="true"></canvas>
+<header class="top"><div class="in"><a class="me" href="#top"><img src="photo.jpg" alt="Geetanjali Chawla" width="44" height="44"><span>Geetanjali Chawla</span></a>
+<nav aria-label="Main"><a href="#results">Results</a><a href="#ai">AI work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#path">Experience</a><a href="#contact">Contact</a></nav><a class="chip" href="Geetanjali_Chawla_Resume.pdf" download data-resume>Resume</a><button id="motion" class="chip">Pause motion</button></div></header>
+<main id="top">
+<section class="hero"><div class="in">
+  <div id="stagebox"><div id="intro"><h1>Geetanjali<br>Chawla</h1><p>Full stack developer building web apps, payment systems and AI features.</p></div>
+  <div id="reply" class="glass" hidden aria-live="polite"><p id="asked"></p><p id="think"></p><p id="text"></p><div id="widget"></div></div></div>
+  <div class="ask"><form id="form" class="bar"><label class="sr" for="q">Ask about Geetanjali</label><input id="q" autocomplete="off" maxlength="160" placeholder="Ask about my work"><button aria-label="Ask">Ask</button></form><div id="chips"></div>
+  <p class="note">Answers are prepared from my resume.</p></div>
+  <div class="hud h1 glass"><b>2⁠–⁠3%</b>platform failures,<br>down from 15⁠–⁠20%</div><div class="hud h2 glass"><b>40%</b>better API<br>performance</div><div class="hud h3 glass"><b>90%</b>fewer transaction<br>failures</div>
+</div></section>
+<section id="results"><div class="in"><h2>From failing to dependable</h2><p class="lead">At Gamemano I re-architected a failing production platform in Node.js and TypeScript, using asynchronous workflows and idempotency.</p>
+  <div class="glass scan"><div class="row"><div><b>15⁠–⁠20%</b><span>failed before</span></div><canvas id="w1" aria-hidden="true"></canvas></div><div class="row good"><div><b>2⁠–⁠3%</b><span>failed after</span></div><canvas id="w2" aria-hidden="true"></canvas></div><p class="note">Each line is one operation. Lines that break are failures. Illustration based on the percentages.</p></div></div></section>
+<section id="ai"><div class="in"><h2>AI I have built into products</h2><div class="two">
+  <article class="glass card"><canvas id="flow" role="img" aria-label="A sentence turning into connected workflow steps"></canvas><h3>AI workflow generator</h3><p>At Devo, plain-language descriptions become security automation workflows, reducing manual playbook creation.</p><ul class="tags"><li>LLMs</li><li>SOAR automation</li></ul></article>
+  <article class="glass card"><canvas id="rag" role="img" aria-label="A question retrieving the closest documents"></canvas><h3>AI support assistant</h3><p>At Gamemano, players ask questions and the assistant finds the right context before answering common queries.</p><ul class="tags"><li>LangChain</li><li>Pinecone</li><li>RAG</li></ul></article></div></div></section>
+<section id="projects"><div class="in"><h2>Projects</h2>
+  <article class="glass proj"><div><h3>Midas Jackpot</h3><p>A casino management system. I designed backend services for payments and player workflows across 4⁠–⁠5 services, with BTCPay and 3⁠–⁠4 payment providers.</p><dl><div><dt>70⁠–⁠80%</dt><dd>fewer duplicate transactions</dd></div><div><dt>30⁠–⁠40%</dt><dd>fewer dependency failures</dd></div></dl></div><svg id="s1" viewBox="0 0 560 300" role="img" aria-label="Payment providers flow through RabbitMQ to the balance"></svg></article>
+  <article class="glass proj flip"><div><h3>Casino platforms backend</h3><p>One shared architecture for Wish Jackpot, Kirin Sweeps and Monkey Temple, with BullMQ jobs and Redis locking across 6⁠–⁠8 critical jobs.</p><dl><div><dt>200⁠–⁠300+</dt><dd>more transactions per minute</dd></div><div><dt>25%</dt><dd>better performance</dd></div></dl></div><svg id="s2" viewBox="0 0 560 300" role="img" aria-label="Three platforms connect to one shared backend"></svg></article></div></section>
+<section id="skills"><div class="in two mid"><div><h2>The stack in orbit</h2><p class="lead">Drag the sphere to spin it.</p><dl class="list"><div><dt>Frontend</dt><dd>React.js, Next.js, Redux, TypeScript, Tailwind CSS</dd></div><div><dt>Backend</dt><dd>Node.js, NestJS, Express.js, FastAPI, Python, Java</dd></div><div><dt>Data and messaging</dt><dd>PostgreSQL, MongoDB, Redis, Kafka, RabbitMQ, BullMQ</dd></div><div><dt>Cloud and AI</dt><dd>AWS, Docker, Kubernetes, LangChain, Pinecone, LLM APIs</dd></div></dl></div><canvas id="ball" role="img" aria-label="Rotating sphere of skill names, also listed as text"></canvas></div></section>
+<section id="path"><div class="in"><h2>Experience</h2><div class="line"><i id="beam"></i><ol id="jobs"></ol></div></div></section>
+</main>
+<footer id="contact"><div class="in"><h2>Let’s build something intelligent</h2><div class="go"><a class="btn" href="mailto:geetanjalichawla1919@gmail.com">geetanjalichawla1919@gmail.com</a><button class="chip" data-copy="geetanjalichawla1919@gmail.com">Copy email</button></div>
+<div class="go"><a class="btn alt" href="tel:+919990354632">+91 99903 54632</a><button class="chip" data-copy="+919990354632">Copy number</button></div>
+<div class="go"><a class="btn" href="Geetanjali_Chawla_Resume.pdf" download data-resume>Download resume (PDF)</a></div><p id="said" class="note" role="status"></p><p class="links"><a href="https://linkedin.com/in/geetanjalichawla">LinkedIn</a><a href="https://github.com/geetanjalichawla">GitHub</a><a href="https://leetcode.com/geetanjalichawla">LeetCode</a></p></div></footer>
+<script src="ai.js"></script></body></html>
