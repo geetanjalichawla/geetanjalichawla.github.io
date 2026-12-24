@@ -1,6 +1,6 @@
 # Geetanjali Chawla – portfolio
 
-Personal website built with Next.js, React and TypeScript: https://geetanjalichawla.github.io
+Personal website built with Next.js, React and TypeScript: https://geetanjali-chawla.vercel.app
 
 ## Run it
 
@@ -19,4 +19,4 @@ Open http://localhost:3000. `npm run build` writes the finished static site to `
 - `lib/stage.ts`: one animation loop shared by every canvas, which skips anything off screen.
 - `public/`: the photo and resume PDF.
 
-Every push to `main` is built and deployed by `.github/workflows/deploy.yml`.
+Every push to `main` is deployed by Vercel, and to GitHub Pages by `.github/workflows/deploy.yml`.

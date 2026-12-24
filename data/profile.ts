@@ -1,7 +1,7 @@
 export const profile = {
   name: "Geetanjali Chawla",
   tagline: "Full stack developer building web apps, payment systems and AI features.",
-  url: "https://geetanjalichawla.github.io",
+  url: "https://geetanjali-chawla.vercel.app",
   email: "geetanjalichawla1919@gmail.com",
   phone: "+91 99903 54632",
   resume: "/Geetanjali_Chawla_Resume.pdf",
